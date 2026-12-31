@@ -305,7 +305,7 @@ export function Core() {
         </mesh>
         <mesh ref={ring2} position={[0, 3.5, 0]}>
           <torusGeometry args={[2.25, 0.055, 10, 64]} />
-          <meshBasicMaterial color="#e879f9" toneMapped={false} />
+          <meshBasicMaterial color="#ff7a1a" toneMapped={false} />
         </mesh>
       </group>
       <group position={[0, 3.5, -13.5]}>

@@ -10,15 +10,15 @@ import { motionBlurFrag } from '../../lib/shaders.js'
    contrast / bloom). The surface chapter desaturates into rainy teal;
    the core chapter pushes neon saturation and emissive bloom. */
 const GRADE_KEYS = [
-  { t: 0.0, sat: 0.16, hue: 0.0, br: 0.0, ct: 0.07, bloom: 1.15 },
-  { t: 0.21, sat: 0.2, hue: 0.01, br: 0.01, ct: 0.09, bloom: 1.25 },
-  { t: 0.3, sat: 0.04, hue: 0.04, br: -0.02, ct: 0.12, bloom: 1.05 },
-  { t: 0.38, sat: -0.06, hue: 0.05, br: -0.04, ct: 0.15, bloom: 0.95 },
-  { t: 0.42, sat: 0.0, hue: 0.04, br: -0.02, ct: 0.13, bloom: 1.05 },
-  { t: 0.5, sat: 0.1, hue: 0.0, br: 0.0, ct: 0.1, bloom: 1.2 },
-  { t: 0.63, sat: 0.34, hue: -0.04, br: 0.02, ct: 0.12, bloom: 1.55 },
-  { t: 0.74, sat: 0.18, hue: 0.0, br: 0.0, ct: 0.1, bloom: 1.3 },
-  { t: 1.0, sat: 0.12, hue: 0.0, br: 0.0, ct: 0.08, bloom: 1.15 },
+  { t: 0.0, sat: 0.02, hue: 0.01, br: -0.01, ct: 0.12, bloom: 0.85 },
+  { t: 0.21, sat: 0.05, hue: 0.01, br: 0.0, ct: 0.13, bloom: 0.9 },
+  { t: 0.3, sat: -0.06, hue: 0.03, br: -0.02, ct: 0.16, bloom: 0.75 },
+  { t: 0.38, sat: -0.12, hue: 0.04, br: -0.03, ct: 0.18, bloom: 0.7 },
+  { t: 0.42, sat: -0.05, hue: 0.03, br: -0.02, ct: 0.16, bloom: 0.78 },
+  { t: 0.5, sat: 0.0, hue: 0.01, br: 0.0, ct: 0.14, bloom: 0.85 },
+  { t: 0.63, sat: 0.16, hue: -0.01, br: 0.01, ct: 0.16, bloom: 1.1 },
+  { t: 0.74, sat: 0.06, hue: 0.01, br: 0.0, ct: 0.14, bloom: 0.9 },
+  { t: 1.0, sat: 0.03, hue: 0.01, br: 0.0, ct: 0.12, bloom: 0.85 },
 ]
 
 export function Effects() {
@@ -56,7 +56,7 @@ export function Effects() {
 
   return (
     <EffectComposer multisampling={isSmall ? 0 : 4} enableNormalPass={false}>
-      <Bloom ref={bloomRef} intensity={1.15} luminanceThreshold={0.28} luminanceSmoothing={0.32} mipmapBlur radius={0.72} />
+      <Bloom ref={bloomRef} intensity={0.85} luminanceThreshold={0.5} luminanceSmoothing={0.32} mipmapBlur radius={0.72} />
       <primitive object={motionBlur} dispose={null} />
       <ChromaticAberration offset={chromaOffset} radialModulation={false} modulationOffset={0.15} />
       <HueSaturation ref={hueRef} hue={0} saturation={0.16} />

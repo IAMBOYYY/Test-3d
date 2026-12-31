@@ -65,7 +65,7 @@ export function CameraRig() {
 
     // eased scroll follow + smoothed velocity (drives motion blur)
     const prev = scrollState.current
-    scrollState.current += (scrollState.target - scrollState.current) * (1 - Math.exp(-clampedDt * 4.2))
+    scrollState.current += (scrollState.target - scrollState.current) * (1 - Math.exp(-clampedDt * 6.5))
     const instVel = clampedDt > 0 ? (scrollState.current - prev) / clampedDt : 0
     scrollState.velocity += (instVel - scrollState.velocity) * (1 - Math.exp(-clampedDt * 6))
 

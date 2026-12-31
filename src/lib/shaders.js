@@ -110,8 +110,8 @@ export const solarFrag = /* glsl */ `
     // Glinting bus-bars between cells.
     float busbar = smoothstep(0.02, 0.0, abs(fract(vUv.x * cell.x) - 0.5) - 0.44);
     vec3 col = base * sunAmt * 1.35;
-    col += vec3(0.15, 0.55, 0.75) * pulse * 1.6;      // cyan energy wave
-    col += vec3(0.45, 0.25, 0.85) * pulse2 * 0.9;     // violet counter-wave
+    col += vec3(0.45, 0.62, 0.78) * pulse * 1.6;      // cyan energy wave
+    col += vec3(0.88, 0.74, 0.55) * pulse2 * 0.9;     // violet counter-wave
     col += vec3(0.35, 0.65, 0.9) * fres * 0.55;       // sheen
     col += vec3(0.5, 0.7, 0.9) * busbar * 0.18;
     gl_FragColor = vec4(col, 1.0);

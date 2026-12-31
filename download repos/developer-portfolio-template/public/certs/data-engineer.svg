@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none" role="img" aria-label="Lakehouse Data Certification Badge">
+  <path d="M80 12L140 46V114L80 148L20 114V46L80 12Z" fill="#141418" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <path d="M80 28L126 54V106L80 132L34 106V54L80 28Z" stroke="#4f86ff" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M54 68L80 54L106 68L80 82L54 68Z" stroke="#f4f5f7" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M54 82L80 96L106 82" stroke="#4f86ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 96L80 110L106 96" stroke="#f4f5f7" stroke-opacity="0.65" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
