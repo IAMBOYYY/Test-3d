@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none" role="img" aria-label="Cloud Data Certification Badge">
+  <circle cx="80" cy="80" r="72" fill="#141418" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <circle cx="80" cy="80" r="56" stroke="#4f86ff" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M56 92h48a14 14 0 0 0 2-27.8A22 22 0 0 0 63.5 58 18 18 0 0 0 56 92Z" stroke="#f4f5f7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68 106h24M80 92v14" stroke="#4f86ff" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

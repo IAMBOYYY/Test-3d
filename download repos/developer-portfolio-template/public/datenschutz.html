@@ -1,0 +1,298 @@
+<!doctype html>
+<html
+  lang="de"
+  data-title-de="Datenschutzerklärung — Alex Morgan"
+  data-title-en="Privacy Policy — Alex Morgan"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Datenschutzerklärung — Alex Morgan</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/geist-mono.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/legal.css" />
+    <script>
+      // Resolve the language before first paint so the correct one is rendered
+      // immediately — mirrors the logic in src/i18n/LanguageProvider.tsx.
+      ;(function () {
+        var KEY = 'portfolio-locale'
+        var root = document.documentElement
+        var locale = null
+
+        try {
+          var stored = localStorage.getItem(KEY)
+          if (stored === 'en' || stored === 'de') locale = stored
+        } catch (error) {}
+
+        if (!locale) {
+          var languages =
+            navigator.languages && navigator.languages.length
+              ? navigator.languages
+              : [navigator.language]
+          locale = languages.some(function (language) {
+            return language.toLowerCase().indexOf('de') === 0
+          })
+            ? 'de'
+            : 'en'
+        }
+
+        root.lang = locale
+        root.setAttribute('data-locale', locale)
+        var title = root.getAttribute('data-title-' + locale)
+        if (title) document.title = title
+      })()
+    </script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="top">
+        <a class="brand" href="/">
+          <img
+            class="brand-logo"
+            src="/logo.svg"
+            alt="Alex Morgan"
+            width="260"
+            height="36"
+          />
+        </a>
+        <div class="top-actions">
+          <div class="lang-switch" role="group" aria-label="Sprache / Language">
+            <button type="button" data-lang-btn="en">EN</button>
+            <button type="button" data-lang-btn="de">DE</button>
+          </div>
+          <a class="back" href="/" data-lang-block="de">&larr; Zur Startseite</a>
+          <a class="back" href="/" data-lang-block="en">&larr; Back to home</a>
+        </div>
+      </header>
+
+      <main>
+        <div data-lang-block="de">
+          <p class="eyebrow">Rechtliches</p>
+          <h1>Datenschutzerklärung</h1>
+          <p class="lead">
+            Mustervorlage — bitte vor Veröffentlichung an deinen eigenen
+            Hosting-Anbieter, ggf. eingesetzte Statistik-Tools und deine
+            Kontaktdaten anpassen. Standardmäßig setzt dieses Template keine
+            Cookies und lädt alle Schriften lokal.
+          </p>
+
+          <section>
+            <h2>1. Verantwortlicher</h2>
+            <p>
+              Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br />
+              [Dein vollständiger Name]<br />
+              [Straße und Hausnummer]<br />
+              [PLZ und Ort]<br />
+              [Land]<br />
+              E-Mail:
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Hosting und Server-Logfiles</h2>
+            <p>
+              Diese Website wird bei [Dein Hosting-Anbieter, Anschrift, Land]
+              gehostet. Beim Aufruf der Website erhebt der Server automatisch
+              Informationen in sogenannten Server-Logfiles (z.&nbsp;B.
+              IP-Adresse, Datum und Uhrzeit des Zugriffs, abgerufene Datei,
+              Browsertyp und Referrer-URL).
+            </p>
+            <p>
+              Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes
+              Interesse am technisch fehlerfreien Betrieb und der Sicherheit der
+              Website). Bitte ergänze hier die tatsächliche Speicherdauer deiner
+              Server-Logs sowie Angaben zum Auftragsverarbeitungsvertrag (AVV).
+            </p>
+          </section>
+
+          <section>
+            <h2>3. Cookies, Local Storage &amp; Drittanbieter</h2>
+            <p>
+              Diese Website setzt standardmäßig <strong>keine Cookies</strong>
+              für Analyse- oder Werbezwecke und bindet
+              <strong>keine externen CDNs oder Google Fonts</strong> ein. Alle
+              Schriften und Assets werden selbst gehostet.
+            </p>
+            <p>
+              Zur Speicherung deiner Sprachauswahl (Deutsch/Englisch) legt diese
+              Website einen Eintrag im lokalen Speicher (Local Storage) deines
+              Browsers unter dem Schlüssel „portfolio-locale“ ab. Dabei werden
+              keine personenbezogenen Daten an den Server übertragen.
+            </p>
+          </section>
+
+          <section>
+            <h2>4. Kontaktaufnahme per E-Mail</h2>
+            <p>
+              Wenn du per E-Mail Kontakt aufnimmst, werden deine Angaben zur
+              Bearbeitung der Anfrage gespeichert (Art. 6 Abs. 1 lit. b bzw.
+              lit. f DSGVO) und gelöscht, sobald sie nicht mehr erforderlich
+              sind. Es gibt kein Kontaktformular auf dieser Website.
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Deine Rechte</h2>
+            <p>
+              Du hast im Rahmen der gesetzlichen Bestimmungen das Recht auf
+              Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
+              Datenübertragbarkeit, Widerspruch sowie Beschwerde bei einer
+              Datenschutz-Aufsichtsbehörde (Art. 15–21, 77 DSGVO).
+            </p>
+          </section>
+        </div>
+
+        <div data-lang-block="en">
+          <p class="eyebrow">Legal</p>
+          <h1>Privacy Policy</h1>
+          <p class="lead">
+            Template placeholder — update with your hosting provider, any
+            optional analytics you enable, and your own contact details before
+            publishing. By default this template sets no cookies and self-hosts
+            all fonts.
+          </p>
+
+          <section>
+            <h2>1. Controller</h2>
+            <p>
+              The controller responsible for data processing on this website
+              is:<br />
+              [Your Full Name]<br />
+              [Street Address]<br />
+              [Postal Code, City]<br />
+              [Country]<br />
+              Email:
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </p>
+          </section>
+
+          <section>
+            <h2>2. Hosting and server log files</h2>
+            <p>
+              This website is hosted by [Your Hosting Provider, Address,
+              Country]. When accessing this site, the server automatically
+              records technical access logs (such as IP address, timestamp,
+              requested file, browser type, and referrer URL).
+            </p>
+            <p>
+              Update this section with your actual log retention period and any
+              data processing agreement (DPA) in place with your hosting
+              provider.
+            </p>
+          </section>
+
+          <section>
+            <h2>3. Cookies, local storage &amp; third-party resources</h2>
+            <p>
+              By default, this website sets <strong>no cookies</strong> for
+              analytics or advertising and makes
+              <strong>no requests to Google Fonts or external CDNs</strong>. All
+              fonts and assets are self-hosted.
+            </p>
+            <p>
+              To remember your preferred language (German/English), this site
+              stores a single value in your browser's local storage under the
+              key <code>portfolio-locale</code>. No personal data is transmitted
+              to the server.
+            </p>
+          </section>
+
+          <section>
+            <h2>4. Contact via email</h2>
+            <p>
+              If you reach out via email, your message and contact details are
+              used solely to respond to your inquiry and deleted once no longer
+              needed. There is no contact form on this site.
+            </p>
+          </section>
+
+          <section>
+            <h2>5. Your rights</h2>
+            <p>
+              Depending on your jurisdiction (e.g. GDPR Art. 15–21, 77), you
+              have the right to request access, rectification, erasure,
+              restriction of processing, data portability, to object, and to
+              lodge a complaint with a supervisory authority.
+            </p>
+          </section>
+        </div>
+      </main>
+
+      <footer class="bottom">
+        <span>© <span id="year">2026</span> Alex Morgan</span>
+        <nav>
+          <a href="/impressum.html" data-lang-block="de">Impressum</a>
+          <a href="/datenschutz.html" aria-current="page" data-lang-block="de">
+            Datenschutz
+          </a>
+          <a href="/impressum.html" data-lang-block="en">Imprint</a>
+          <a
+            href="/datenschutz.html"
+            aria-current="page"
+            data-lang-block="en"
+          >
+            Privacy
+          </a>
+        </nav>
+      </footer>
+    </div>
+    <script>
+      ;(function () {
+        var KEY = 'portfolio-locale'
+        var root = document.documentElement
+
+        function apply(locale, persist) {
+          root.lang = locale
+          root.setAttribute('data-locale', locale)
+
+          var title = root.getAttribute('data-title-' + locale)
+          if (title) document.title = title
+
+          var buttons = document.querySelectorAll('[data-lang-btn]')
+          Array.prototype.forEach.call(buttons, function (button) {
+            button.setAttribute(
+              'aria-pressed',
+              String(button.getAttribute('data-lang-btn') === locale),
+            )
+          })
+
+          if (persist) {
+            try {
+              localStorage.setItem(KEY, locale)
+            } catch (error) {}
+          }
+        }
+
+        apply(root.getAttribute('data-locale') || 'de', false)
+
+        Array.prototype.forEach.call(
+          document.querySelectorAll('[data-lang-btn]'),
+          function (button) {
+            button.addEventListener('click', function () {
+              apply(button.getAttribute('data-lang-btn'), true)
+            })
+          },
+        )
+      })()
+    </script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear()
+    </script>
+  </body>
+</html>
